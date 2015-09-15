@@ -1,1 +1,3 @@
-**Do not visit the Help Desk for any Linux-related issues.  They will re-image your machine.**
+Maintenance
+* [Installing Software](Installing-Software)
+* [Software Updates](Software-Updates)
