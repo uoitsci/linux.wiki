@@ -11,3 +11,5 @@ On the next screen you are prompted to create a user account and name your compu
 _**Note:**  This password is different than the one you use to log into Windows and the Help Desk is not able to reset it.  Please remember it._
 
 The system will take a moment to configure the system, then you will be taken to the login screen.  Enter in your password and click **Log In**.
+
+![Login Screen](http://i.imgur.com/YW8wWtS.png)
