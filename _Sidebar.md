@@ -2,6 +2,10 @@
 
 * [Getting Started](Getting-Started)
 
+# Configuration
+
+* [Wireless](Wireless)
+
 # Maintenance
 
 * [Installing Software](Installing-Software)
