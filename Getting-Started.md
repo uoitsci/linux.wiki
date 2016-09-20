@@ -12,4 +12,6 @@ _**Note:**  This password is different than the one you use to log into Windows 
 
 The system will take a moment to configure the system, then you will be taken to the login screen.  Enter in your password and click **Log In**.
 
+When you've logged in, check out the [wireless setup instructions](Wireless) to get Wi-Fi working.
+
 ![Login Screen](http://i.imgur.com/YW8wWtS.png)
